@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <circle cx="50" cy="50" r="45" fill="#4ECDC4"/>
+  
+  <!-- Radio Body -->
+  <rect x="20" y="30" width="60" height="40" rx="8" fill="#2C3E50"/>
+  
+  <!-- Speaker Grill -->
+  <circle cx="38" cy="50" r="12" fill="#FFFFFF"/>
+  <circle cx="38" cy="50" r="4" fill="#2C3E50"/>
+  
+  <!-- Tuning Dials -->
+  <circle cx="65" cy="45" r="5" fill="#FF6B6B"/>
+  <circle cx="65" cy="60" r="5" fill="#FFFFFF"/>
+  
+  <!-- Antenna -->
+  <line x1="25" y1="30" x2="15" y2="10" stroke="#2C3E50" stroke-width="5" stroke-linecap="round"/>
+</svg>

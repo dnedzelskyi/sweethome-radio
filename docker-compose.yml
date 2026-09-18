@@ -1,0 +1,10 @@
+services:
+  sweethome-radio:
+    image: sweethome-radio:latest
+    container_name: sweethome-radio
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "3005:3005"
+    restart: unless-stopped
