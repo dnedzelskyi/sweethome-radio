@@ -1,0 +1,7 @@
+services:
+  sweethome-radio:
+    image: ghcr.io/dnedzelskyi/sweethome-radio:latest
+    container_name: sweethome-radio
+    ports:
+      - "3005:3005"
+    restart: unless-stopped
