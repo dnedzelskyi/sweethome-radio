@@ -26,27 +26,57 @@ export const RADIO_STREAMS = [
   },
   {
     id: 6,
+    name: 'Bossa Nova Brazil',
+    url: 'http://54.38.43.201:8009/stream-128kmp3-BossaNovaBrazil',
+  },
+  {
+    id: 7,
+    name: 'Radio Record Lo-Fi',
+    url: 'https://radiorecord.hostingradio.ru/lofi96.aacp',
+  },
+  {
+    id: 8,
     name: "П'ятниця",
     url: 'https://cast.mediaonline.net.ua/radiopyatnica320',
   },
   {
-    id: 7,
+    id: 9,
     name: 'Radio Jazz Gold',
     url: 'https://online.radiojazz.ua/RadioJazz_Gold',
   },
   {
-    id: 8,
+    id: 10,
     name: 'Radio Jazz',
     url: 'https://online.radiojazz.ua/RadioJazz',
   },
   {
-    id: 9,
+    id: 11,
+    name: 'Ella Radio - Bossa Nova',
+    url: 'https://stream.ella-radio.de/ella-smooth-bossa-nova/mp3-192/?ref=radio-browser',
+  },
+  {
+    id: 12,
     name: 'Radio Jazz Christmas',
     url: 'https://online.radiojazz.ua/RadioJazz_Christmas_HD',
   },
   {
-    id: 10,
+    id: 13,
     name: 'Lounge FM',
     url: 'https://cast.mediaonline.net.ua/loungefm320',
+  },
+  {
+    id: 14,
+    name: '0R - LO-FI',
+    url: 'https://0nlineradio.radioho.st/0r-lo-fi?ref=radio-browser26',
+  },
+  {
+    id: 15,
+    name: 'Reggae Chill Cafe',
+    url: 'https://maggie.torontocast.com:2020/stream/reggaechillcafe',
+  },
+  {
+    id: 16,
+    name: 'Airport Lounge Radio',
+    url: 'https://az1.mediacp.eu/listen/airport-lounge-radio/radio.mp3',
   },
 ];
